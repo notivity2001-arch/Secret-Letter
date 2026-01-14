@@ -1,0 +1,67 @@
+/* General page styling */
+body {
+  font-family: 'Merriweather', serif;
+  background-color: #fff0f5; /* soft pink background */
+  color: #333;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  height: 100vh;  
+  margin: 0; 
+}
+
+/* Question boxes */
+.question-box {
+  background: #fff;
+  border: 2px solid #ffb6c1; 
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: 'Merriweather', serif;
+}
+
+/* Envelope container */
+.envelope {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  min-height: 200px;
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+  /* fade-in setup */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 4s ease;
+}
+
+.envelope.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Letter inside envelope */
+.letter {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+
+/* Romantic text style */
+.love-letter {
+  font-family: 'Delius', cursive;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #b22222; /* deep romantic red */
+}
+
+/* Utility class to hide elements */
+.hidden {
+  display: none;
+}

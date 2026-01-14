@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secret Message!</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Delius&family=Merriweather&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="nameScreen" class="question-box">
+  <h2>Whats your name?</h2>
+  <input type="text" id="nameInput">
+  <button onclick="checkName()">Continue</button>
+</div>
+
+<div id="q1" class="hidden question-box">
+  <h2>Hmm okayy...</h2> 
+  <p>If youre really her then what is my favorite color?</p>
+  <input type="text" id="a1">
+  <button onclick="checkQ1()">Next</button>
+</div>
+
+<div id="q2" class="hidden question-box">
+  <h2>Easy Question.</h2>
+  <p>Anybody can say thatt. What is my favorite thing to eat then?</p>
+  <input type="text" id="a2">
+  <button onclick="checkQ2()">Next</button>
+</div>
+
+<div id="q3" class="hidden question-box">
+  <h2>It really is youu babyyy</h2>
+  <p>I love you so muchh. Though may I ask, what’s so special about me anywayy?</p>
+  <textarea rows="3" type="text" id="a3"></textarea>
+  <button onclick="checkQ3()">Next</button>
+</div>
+
+<!-- Envelope container -->
+<div id="envelope" class="envelope hidden">
+  <div class="letter">
+    <h1 style="text-align: center; font-family: Delius">Happy 9th Monthsary Babyyy!!!!!</h1>
+    <p id="letter-text" class="love-letter"></p>
+  </div>
+</div>
+
+<div id="refused" class="hidden question-box">
+  <h2>Who are you???</h2>
+  <p>Get outta hereeee this is for one person and ONE person only 😠😠😠😠.</p>
+</div>
+
+<!-- ✅ Script goes last -->
+<script src="script.js"></script>
+</body>
+</html>
